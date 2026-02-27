@@ -17,7 +17,8 @@
       "skills": [
         "./skills/shopify-liquid-themes",
         "./skills/liquid-theme-standards",
-        "./skills/liquid-theme-a11y"
+        "./skills/liquid-theme-a11y",
+        "./skills/liquid-theme-alpine-tailwind"
       ]
     }
   ]
